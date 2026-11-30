@@ -1,0 +1,5 @@
+/* Keep the full site navigation available when JavaScript is disabled. */
+.header-inner{height:auto;min-height:84px;flex-wrap:wrap;padding-block:16px}
+.menu-btn{display:none}
+.main-nav{display:flex;position:static;flex-wrap:wrap;min-width:0;border:0;box-shadow:none;padding:0;gap:12px 24px;background:transparent}
+.main-nav a{padding:8px 0}

@@ -1,0 +1,15 @@
+{
+  "name": "Let It In",
+  "short_name": "Let It In",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080e11",
+  "theme_color": "#080e11",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
