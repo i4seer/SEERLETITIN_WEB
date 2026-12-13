@@ -4,7 +4,10 @@
   "publisher": "Seer Press",
   "company": "Institute for Seer LLC",
   "base_url": "https://letitin.i4seer.com",
-  "updated": "2026-11-30",
+  "updated": "2026-12-13",
   "source_project": "C:/SEERLETITIN",
-  "publication_note": "All seven books are coming soon, confirmed by the author on November 30, 2026."
+  "publication_note": "Books 1–6 are published, confirmed by the author on December 13, 2026. The World They Kept (Book 7) is expected by the end of next week, December 20, 2026, and concludes the seven-book series.",
+  "series_total": 7,
+  "series_status": "final book forthcoming",
+  "series_concludes_with": 7
 }

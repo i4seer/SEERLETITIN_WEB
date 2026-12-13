@@ -5,8 +5,7 @@ Inspired by the Seer Fairies website's book browsing, author pages, series guida
 and collection links. Let It In has its own charcoal, ivory, and burnt-orange theme,
 the Alfa Slab One lettering used on the actual covers, and original book artwork.
 
-All seven books are **coming soon**, confirmed by the author November 30, 2026.
-No release dates, prices, Amazon links, or review claims have been invented.
+Books 1–6 are **published**, confirmed by the author December 13, 2026. Amazon confirms six Kindle editions and lists paperback editions for Books 1–5. The World They Kept (Book 7) is the concluding novel, expected by the end of next week: December 20, 2026. This is a release-window deadline, not a confirmed exact publication day or preorder date.
 
 ## Local files and deployment
 
@@ -26,13 +25,13 @@ edit those sources instead of editing generated HTML.
 To refresh covers, scenes, and descriptions from the book project,
 run `python scripts/sync_content.py --source C:/SEERLETITIN`, then rebuild. Refreshing
 images requires Pillow. The source book folders are read only. The import preserves
-publication statuses and edition links already set in `data/books.json`.
+publication statuses, edition links, release-window fields and finale flags already set in `data/books.json`.
 
 ## Publication updates
 
 Each entry in `data/books.json` owns its `status`, `kindle`, and `paperback` fields.
 When a book is published, set its status to `published` and add the confirmed Amazon
-edition URLs. Update the coming-soon introductions and news in `scripts/build_site.py`
+edition URLs. Update the publication introductions and news in `scripts/build_site.py`
 to match the actual announcement, then rebuild. The builder refuses a published book
 without a confirmed Amazon edition link. ISBNs come from the supplied metadata.
 
@@ -40,7 +39,7 @@ without a confirmed Amazon edition link. ISBNs come from the supplied metadata.
 
 Book titles, taglines, descriptions, and ISBNs come from `C:/SEERLETITIN/bookNN`.
 Reading samples are handled by Amazon after publication. The full manuscripts
-and production files are not copied into this website. Cover imports use the latest numbered front-cover previews;
+and production files are not copied into this website. Cover imports prefer current production `images-print/cover-front.png` exports, falling back to a numbered preview only when a production front is absent;
 wide scenes use the original text-free background masters. Source hashes and asset
 dimensions are recorded in `docs/source-inventory.json`.
 
@@ -52,3 +51,11 @@ Fonts and their licenses are included under `assets/fonts`. The menu works with
 keyboard focus, Escape, outside clicks, and reduced-motion preferences. Links and
 all content remain available without JavaScript; the mobile navigation also has
 a no-script fallback.
+
+## December 13, 2026 publication and cover refresh
+
+All seven production fronts and their text-free background scenes are refreshed from `C:/SEERLETITIN`. The author confirmed Books 1–6 published. The supplied Amazon series views show six Kindle entries despite a stale four-book heading. Paperback ASINs are listed for Books 1–5, with Add to cart for 1–4 and buying options for 5. Book 6 links to its Kindle ASIN in the paperback view, and the individual page exposes only Kindle; no Book 6 paperback link is invented. Evidence and exact URLs are saved in `docs/amazon-editions.json`.
+
+Book 7, *The World They Kept*, remains forthcoming. Its `release_window_end` is `2026-12-20`, interpreting the author's “end of next week” on Sunday, December 13. Reader-facing copy says “Expected by December 20, 2026.” An exact release day is not claimed in structured data. Its refreshed cover is featured separately on Home, Books, The Story and News, and the individual book page states that it is the seventh and final novel and concludes the series. The six published books have edition links. The site is not labeled complete already; Book 7 is the announced conclusion.
+
+The existing dark theme, author biography and seven-collection navigation are retained. Reading samples remain on Amazon after publication. All work is local; the owner handles GitHub, deployment and validation.

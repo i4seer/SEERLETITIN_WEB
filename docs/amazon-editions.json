@@ -1,0 +1,100 @@
+{
+  "verified_on": "2026-12-13",
+  "author_confirmation": "Books 1–6 are published. Book 7 is due at the end of next week and finishes the series.",
+  "series_links": {
+    "kindle": "https://www.amazon.com/dp/B0HN37XC98?binding=kindle_edition",
+    "paperback": "https://www.amazon.com/dp/B0HN37XC98?binding=paperback"
+  },
+  "edition_counts": {
+    "kindle": 6,
+    "paperback_listed": 5,
+    "paperback_with_add_to_cart": 4
+  },
+  "verification_notes": "Checked both supplied series URLs in the browser. The stale series heading says four books, while the actual list and Kindle purchase bundle contain six. All six have Buy now controls on the Kindle view. Paperback view has Add to cart for Books 1–4; Book 5 exposes a paperback ASIN with See all buying options. Book 6 links back to its Kindle ASIN, and its individual Kindle page shows only a Kindle format. No Book 6 paperback link is invented.",
+  "books": [
+    {
+      "number": 1,
+      "title": "What We Asked For",
+      "slug": "what-we-asked-for",
+      "status": "published",
+      "kindle": "https://www.amazon.com/dp/B0HLPL8714",
+      "paperback": "https://www.amazon.com/dp/B0HTC4TF6D",
+      "release_window_end": null,
+      "release_window_label": null,
+      "release_window_precision": null,
+      "concludes_series": null
+    },
+    {
+      "number": 2,
+      "title": "Someone Else Is Home",
+      "slug": "someone-else-is-home",
+      "status": "published",
+      "kindle": "https://www.amazon.com/dp/B0HM57C6Z1",
+      "paperback": "https://www.amazon.com/dp/B0HTBZSZBJ",
+      "release_window_end": null,
+      "release_window_label": null,
+      "release_window_precision": null,
+      "concludes_series": null
+    },
+    {
+      "number": 3,
+      "title": "Those Who Stayed",
+      "slug": "those-who-stayed",
+      "status": "published",
+      "kindle": "https://www.amazon.com/dp/B0HVQZJ6DT",
+      "paperback": "https://www.amazon.com/dp/B0HVVB3P36",
+      "release_window_end": null,
+      "release_window_label": null,
+      "release_window_precision": null,
+      "concludes_series": null
+    },
+    {
+      "number": 4,
+      "title": "The Quiet House",
+      "slug": "the-quiet-house",
+      "status": "published",
+      "kindle": "https://www.amazon.com/dp/B0HVV9K1CQ",
+      "paperback": "https://www.amazon.com/dp/B0HVV94CVH",
+      "release_window_end": null,
+      "release_window_label": null,
+      "release_window_precision": null,
+      "concludes_series": null
+    },
+    {
+      "number": 5,
+      "title": "What We Remember",
+      "slug": "what-we-remember",
+      "status": "published",
+      "kindle": "https://www.amazon.com/dp/B0HVY3JXBZ",
+      "paperback": "https://www.amazon.com/dp/B0HVY4WDVL",
+      "release_window_end": null,
+      "release_window_label": null,
+      "release_window_precision": null,
+      "concludes_series": null
+    },
+    {
+      "number": 6,
+      "title": "Better Every Day",
+      "slug": "better-every-day",
+      "status": "published",
+      "kindle": "https://www.amazon.com/dp/B0HVXV7WVQ",
+      "paperback": "",
+      "release_window_end": null,
+      "release_window_label": null,
+      "release_window_precision": null,
+      "concludes_series": null
+    },
+    {
+      "number": 7,
+      "title": "The World They Kept",
+      "slug": "the-world-they-kept",
+      "status": "forthcoming",
+      "kindle": "",
+      "paperback": "",
+      "release_window_end": "2026-12-20",
+      "release_window_label": "Expected by December 20, 2026",
+      "release_window_precision": "end of next week; no exact day announced",
+      "concludes_series": true
+    }
+  ]
+}

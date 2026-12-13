@@ -4,9 +4,9 @@
     "title": "What We Asked For",
     "slug": "what-we-asked-for",
     "isbn": "9798950268403",
-    "status": "forthcoming",
-    "kindle": "",
-    "paperback": "",
+    "status": "published",
+    "kindle": "https://www.amazon.com/dp/B0HLPL8714",
+    "paperback": "https://www.amazon.com/dp/B0HTC4TF6D",
     "cover": "/assets/covers/what-we-asked-for.webp",
     "scene": "/assets/scenes/what-we-asked-for.webp",
     "tagline": "The school came back. One classroom did not.",
@@ -17,16 +17,19 @@
     "cover_size": [
       800,
       1280
-    ]
+    ],
+    "is_series_finale": false,
+    "publication_confirmed_on": "2026-12-13",
+    "edition_verified_on": "2026-12-13"
   },
   {
     "number": 2,
     "title": "Someone Else Is Home",
     "slug": "someone-else-is-home",
     "isbn": "9798950268427",
-    "status": "forthcoming",
-    "kindle": "",
-    "paperback": "",
+    "status": "published",
+    "kindle": "https://www.amazon.com/dp/B0HM57C6Z1",
+    "paperback": "https://www.amazon.com/dp/B0HTBZSZBJ",
     "cover": "/assets/covers/someone-else-is-home.webp",
     "scene": "/assets/scenes/someone-else-is-home.webp",
     "tagline": "He wants to go home. Someone already has.",
@@ -37,16 +40,19 @@
     "cover_size": [
       800,
       1280
-    ]
+    ],
+    "is_series_finale": false,
+    "publication_confirmed_on": "2026-12-13",
+    "edition_verified_on": "2026-12-13"
   },
   {
     "number": 3,
     "title": "Those Who Stayed",
     "slug": "those-who-stayed",
     "isbn": "9798950268434",
-    "status": "forthcoming",
-    "kindle": "",
-    "paperback": "",
+    "status": "published",
+    "kindle": "https://www.amazon.com/dp/B0HVQZJ6DT",
+    "paperback": "https://www.amazon.com/dp/B0HVVB3P36",
     "cover": "/assets/covers/those-who-stayed.webp",
     "scene": "/assets/scenes/those-who-stayed.webp",
     "tagline": "Someone used his face. Someone else paid for it.",
@@ -57,16 +63,19 @@
     "cover_size": [
       800,
       1280
-    ]
+    ],
+    "is_series_finale": false,
+    "publication_confirmed_on": "2026-12-13",
+    "edition_verified_on": "2026-12-13"
   },
   {
     "number": 4,
     "title": "The Quiet House",
     "slug": "the-quiet-house",
     "isbn": "9798950268441",
-    "status": "forthcoming",
-    "kindle": "",
-    "paperback": "",
+    "status": "published",
+    "kindle": "https://www.amazon.com/dp/B0HVV9K1CQ",
+    "paperback": "https://www.amazon.com/dp/B0HVV94CVH",
     "cover": "/assets/covers/the-quiet-house.webp",
     "scene": "/assets/scenes/the-quiet-house.webp",
     "tagline": "The dog survived. The treatment wasn't finished.",
@@ -77,16 +86,19 @@
     "cover_size": [
       800,
       1280
-    ]
+    ],
+    "is_series_finale": false,
+    "publication_confirmed_on": "2026-12-13",
+    "edition_verified_on": "2026-12-13"
   },
   {
     "number": 5,
     "title": "What We Remember",
     "slug": "what-we-remember",
     "isbn": "9798950268458",
-    "status": "forthcoming",
-    "kindle": "",
-    "paperback": "",
+    "status": "published",
+    "kindle": "https://www.amazon.com/dp/B0HVY3JXBZ",
+    "paperback": "https://www.amazon.com/dp/B0HVY4WDVL",
     "cover": "/assets/covers/what-we-remember.webp",
     "scene": "/assets/scenes/what-we-remember.webp",
     "tagline": "They brought her home. Someone kept the instructions.",
@@ -97,15 +109,18 @@
     "cover_size": [
       800,
       1280
-    ]
+    ],
+    "is_series_finale": false,
+    "publication_confirmed_on": "2026-12-13",
+    "edition_verified_on": "2026-12-13"
   },
   {
     "number": 6,
     "title": "Better Every Day",
     "slug": "better-every-day",
     "isbn": "9798950268465",
-    "status": "forthcoming",
-    "kindle": "",
+    "status": "published",
+    "kindle": "https://www.amazon.com/dp/B0HVXV7WVQ",
     "paperback": "",
     "cover": "/assets/covers/better-every-day.webp",
     "scene": "/assets/scenes/better-every-day.webp",
@@ -117,7 +132,11 @@
     "cover_size": [
       800,
       1280
-    ]
+    ],
+    "is_series_finale": false,
+    "publication_confirmed_on": "2026-12-13",
+    "edition_verified_on": "2026-12-13",
+    "paperback_note": "No individual paperback edition is listed in the supplied Amazon series view or the Book 6 format selector as of December 13, 2026."
   },
   {
     "number": 7,
@@ -137,6 +156,11 @@
     "cover_size": [
       800,
       1280
-    ]
+    ],
+    "is_series_finale": true,
+    "release_window_end": "2026-12-20",
+    "release_window_label": "Expected by December 20, 2026",
+    "release_window_precision": "end of next week; no exact day announced",
+    "concludes_series": true
   }
 ]

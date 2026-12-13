@@ -28,7 +28,7 @@ def sync(source):
         copy_text = (folder / 'images-print/cover-copy.txt').read_text(encoding='utf-8')
         copy = {m[1].strip(): m[2].strip() for m in re.finditer(r'^## ([^\n]+)\n(.*?)(?=^## |\Z)', copy_text, re.M | re.S)}
         old = existing.get(number, {})
-        book = {'number': number, 'title': title, 'slug': slug,
+        book = {**old, 'number': number, 'title': title, 'slug': slug,
                 'isbn': re.search(r'scheme: ISBN-13\s+text:\s*"([0-9]+)"', metadata)[1],
                 'status': old.get('status', 'forthcoming'),
                 'kindle': old.get('kindle', ''), 'paperback': old.get('paperback', ''),
@@ -37,9 +37,9 @@ def sync(source):
                 'tagline': copy['FRONT TAGLINE'], 'hook': copy['BACK HOOK'],
                 'blurb': copy['BACK BLURB'], 'closing': copy['BACK CLOSING'],
                 'source': f'book{number:02}/images-print/cover-copy.txt'}
-        cover = folder / 'cover-concepts/cover-front-preview.png'
+        cover = folder / 'images-print/cover-front.png'
         if not cover.exists():
-            cover = folder / 'images-print/cover-front.png'
+            cover = folder / 'cover-concepts/cover-front-preview.png'
         scene = folder / 'images-print' / SCENES[number - 1]
         for path, url, size in [(cover, book['cover'], (800, 1280)), (scene, book['scene'], (1920, 1320))]:
             destination = ROOT / url.lstrip('/')

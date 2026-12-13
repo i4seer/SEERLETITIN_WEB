@@ -1,8 +1,8 @@
 [
   {
-    "source": "book01/cover-concepts/cover-front-preview.png",
+    "source": "book01/images-print/cover-front.png",
     "asset": "/assets/covers/what-we-asked-for.webp",
-    "source_sha256": "cfa4dd99791b1c0b3eccf86d7b8076deca25b8e4d92ad3d90cdb3b8d81421b7f",
+    "source_sha256": "538381f1a86fcc1d38ae2f59fa945724f0cf2358cbcaef4024af6fd4a737b57e",
     "dimensions": [
       800,
       1280
@@ -18,9 +18,9 @@
     ]
   },
   {
-    "source": "book02/cover-concepts/cover-front-preview.png",
+    "source": "book02/images-print/cover-front.png",
     "asset": "/assets/covers/someone-else-is-home.webp",
-    "source_sha256": "7138789a8e04eb1b3a7d7d52be843124da56920621a26f4444c4f247ca7e52ee",
+    "source_sha256": "654c522cec74f2f198412d54d4841932a221286f55a7fd49a2e24c91c2fabce4",
     "dimensions": [
       800,
       1280
@@ -36,9 +36,9 @@
     ]
   },
   {
-    "source": "book03/cover-concepts/cover-front-preview.png",
+    "source": "book03/images-print/cover-front.png",
     "asset": "/assets/covers/those-who-stayed.webp",
-    "source_sha256": "7406198d427b8421bc570d134a907ddbfee58046b0d478443c0887e590ded758",
+    "source_sha256": "8a38bd928eb48bc09aaa04b368957ade77296ca492cc0183cc30825177bb43bf",
     "dimensions": [
       800,
       1280
@@ -54,9 +54,9 @@
     ]
   },
   {
-    "source": "book04/cover-concepts/cover-front-preview.png",
+    "source": "book04/images-print/cover-front.png",
     "asset": "/assets/covers/the-quiet-house.webp",
-    "source_sha256": "756adaf8b2bea9b257096dc6682ab1723bd96ff5253f3a8b3cd8a752773e2ac8",
+    "source_sha256": "af182349ddb40526e2b599bf05f56dabf456bde1bec56d0bf4ae73950928c9d7",
     "dimensions": [
       800,
       1280
@@ -72,9 +72,9 @@
     ]
   },
   {
-    "source": "book05/cover-concepts/cover-front-preview.png",
+    "source": "book05/images-print/cover-front.png",
     "asset": "/assets/covers/what-we-remember.webp",
-    "source_sha256": "0f09ad5efb8dccea6cf3bef81ff16cffe0a93a04ec1892ca56fc9a7fb5a7cd73",
+    "source_sha256": "7ab076b96f8fd321055b83dbef5e6b6654ab1e5221edfe228a6181bddeca4c66",
     "dimensions": [
       800,
       1280
@@ -90,9 +90,9 @@
     ]
   },
   {
-    "source": "book06/cover-concepts/cover-front-preview.png",
+    "source": "book06/images-print/cover-front.png",
     "asset": "/assets/covers/better-every-day.webp",
-    "source_sha256": "7a6e2bea8b99062848bb23d6f8bcdaced2969131645c67f95f4a24e6948c0c0a",
+    "source_sha256": "0847c5eb114158ebb24ef835d1ac27fb5bd2dd7afe577935ffe900c1efee98c2",
     "dimensions": [
       800,
       1280
@@ -108,9 +108,9 @@
     ]
   },
   {
-    "source": "book07/cover-concepts/cover-front-preview.png",
+    "source": "book07/images-print/cover-front.png",
     "asset": "/assets/covers/the-world-they-kept.webp",
-    "source_sha256": "518af0dad334badb764835dceda955697cbbb903b480201051d947e0949fa3b1",
+    "source_sha256": "325c683fde0e5b7a15a6da436dd0bf11df39a23ff2d610fb6b88f19e5517a3c1",
     "dimensions": [
       800,
       1280
