@@ -94,12 +94,12 @@ def subhero(eyebrow, title, description, crumbs=''):
 
 
 def card(book, heading='h3', tagline=False):
-    editions = '<div class="book-editions">' + ''.join('<a href="' + e(book[key]) + '" rel="noopener">' + label + '</a>' for key, label in [('kindle', 'Kindle'), ('paperback', 'Paperback')] if book.get(key)) + '</div>' if book['status'] == 'published' else ''
+    editions = '<div class="book-editions">' + ''.join('<a href="' + e(book[key]) + '" target="_blank" rel="noopener">' + label + '</a>' for key, label in [('kindle', 'Kindle'), ('paperback', 'Paperback')] if book.get(key)) + '</div>' if book['status'] == 'published' else ''
     return '<article class="book-card"><a class="book-art" href="' + book_url(book) + '">' + cover(book) + '</a><p class="book-number">Book ' + str(book['number']) + '</p><' + heading + '><a href="' + book_url(book) + '">' + e(book['title']) + '</a></' + heading + '>' + ('<p class="tagline">' + e(book['tagline']) + '</p>' if tagline else '') + status(book) + editions + '</article>'
 
 
 def series_links():
-    return '<div class="actions">' + ''.join('<a class="btn btn-outline" href="' + e(url) + '" rel="noopener">Amazon ' + label + ' series</a>' for label, url in [('Kindle', PUBLICATION['series_links']['kindle']), ('paperback', PUBLICATION['series_links']['paperback'])]) + '</div>'
+    return '<div class="actions">' + ''.join('<a class="btn btn-outline" href="' + e(url) + '" target="_blank" rel="noopener">Amazon ' + label + ' series</a>' for label, url in [('Kindle', PUBLICATION['series_links']['kindle']), ('paperback', PUBLICATION['series_links']['paperback'])]) + '</div>'
 
 
 def finale_feature():
@@ -118,7 +118,7 @@ def buy_links(book):
     urls = [(label, book.get(key)) for label, key in [('Kindle', 'kindle'), ('Paperback', 'paperback')] if book.get(key)]
     if not urls or any(urlsplit(url).hostname not in {'amazon.com', 'www.amazon.com'} for _, url in urls):
         raise ValueError('Published books require confirmed Amazon edition links: ' + book['title'])
-    return '<div class="actions">' + ''.join('<a class="btn btn-primary" href="' + e(url) + '" rel="noopener">' + label + '</a>' for label, url in urls) + '</div>'
+    return '<div class="actions">' + ''.join('<a class="btn btn-primary" href="' + e(url) + '" target="_blank" rel="noopener">' + label + '</a>' for label, url in urls) + '</div>'
 
 
 def build():
