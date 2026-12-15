@@ -5,12 +5,12 @@ Reads the local data files and assets. Never deploys or accesses GitHub.
 """
 from pathlib import Path
 from urllib.parse import urlsplit
+from update_collections import render_promotion, update as update_discovery
 import hashlib, html, json, re
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = json.loads((ROOT / 'data/site.json').read_text(encoding='utf-8'))
 BOOKS = json.loads((ROOT / 'data/books.json').read_text(encoding='utf-8'))
-COLLECTIONS = json.loads((ROOT / 'data/collections.json').read_text(encoding='utf-8'))
 NAVIGATION = json.loads((ROOT / 'data/seer-family.json').read_text(encoding='utf-8'))
 PUBLICATION = json.loads((ROOT / 'docs/amazon-editions.json').read_text(encoding='utf-8'))
 PUBLISHED = [book for book in BOOKS if book['status'] == 'published']
@@ -77,8 +77,8 @@ def header(active):
 
 
 def footer():
-    others = ''.join('<a href="' + e(c['website']) + '">' + e(c['name']) + '</a>' for c in COLLECTIONS)
-    return '<footer class="footer"><div class="shell"><div class="footer-grid"><div>' + brand() + '<p>Ordinary families. Unfamiliar intentions. Connected science fiction horror by B. Carter, published by Seer Press.</p><a class="text-link" href="https://i4seer.com/">Visit i4Seer</a></div><div><h2>Explore Let It In</h2><nav class="footer-links" aria-label="Let It In pages"><a href="/books/">The books</a><a href="/series/#reading-order">Reading order</a><a href="/series/">The story</a><a href="/about/">About B. Carter</a><a href="/news/">Publication news</a><a href="/contact/">Contact</a></nav></div><div><h2>Other Seer collections</h2><nav class="footer-links" aria-label="Other collections">' + others + '<a href="/other-series/">Explore all collections</a></nav></div></div><div class="footer-base"><span>© 2026 Institute for Seer LLC. All rights reserved.</span><span>Let It In · A Seer Press series</span></div></div></footer>'
+    others = '<a href="https://i4seer.com/series/">All Seer Press series</a>'
+    return '<footer class="footer"><div class="shell"><div class="footer-grid"><div>' + brand() + '<p>Ordinary families. Unfamiliar intentions. Connected science fiction horror by B. Carter, published by Seer Press.</p><a class="text-link" href="https://i4seer.com/">Visit i4Seer</a></div><div><h2>Explore Let It In</h2><nav class="footer-links" aria-label="Let It In pages"><a href="/books/">The books</a><a href="/series/#reading-order">Reading order</a><a href="/series/">The story</a><a href="/about/">About B. Carter</a><a href="/news/">Publication news</a><a href="/contact/">Contact</a></nav></div><div><h2>Other Seer collections</h2><nav class="footer-links" aria-label="Other collections">' + others + '</nav></div></div><div class="footer-base"><span>© 2026 Institute for Seer LLC. All rights reserved.</span><span>Let It In · A Seer Press series</span></div></div></footer>'
 
 
 def page(route, title, description, content, active='', art=None, schema=None, track=True):
@@ -138,9 +138,7 @@ def build():
     home += '<section class="section section-panel"><div class="shell"><div class="section-top"><div><p class="eyebrow">Books 1–6 · Available now</p><h2>What did we let in?</h2></div><a class="text-link" href="/books/">Explore the published books</a></div><div class="cover-shelf">' + ''.join(card(b) for b in PUBLISHED) + '</div>' + series_links() + '</div></section>'
     home += finale_feature()
     home += '<section class="section"><div class="shell scene-feature"><figure>' + image(second['scene'], 'A chair beside an observation window overlooking an unfamiliar industrial world', (1516, 1037)) + '<figcaption>From the cover artwork for Someone Else Is Home.</figcaption></figure><div><p class="eyebrow">Someone Else Is Home · Book 2</p><h2>He wants to go home.<br>Someone already has.</h2><p>Mark Ellery promised his daughter a driving lesson. Now he is in a room he cannot leave, answering questions about the life he wants back.</p><p>His wife and daughter believe he has already returned. Every ordinary thing he remembers could help the man who took his place.</p><a class="text-link" href="' + book_url(second) + '">Meet Mark Ellery</a></div></div></section>'
-    by_slug = {c['slug']: c for c in COLLECTIONS}
-    chosen = [by_slug[slug] for slug in ('seer-warns', 'seer-stories', 'seer-fairies')]
-    home += '<section class="section"><div class="shell"><div class="section-top"><div><p class="eyebrow">More from Seer Press</p><h2>There’s more beyond this door.</h2></div><a class="text-link" href="/other-series/">All Seer collections</a></div>' + collections(chosen) + '</div></section>'
+    home += render_promotion(ROOT)
     page('/', 'Let It In — Science Fiction Horror by B. Carter', 'Books 1–6 of Let It In are available now. The World They Kept, Book 7, concludes the series and is expected by December 20, 2026.', home, '/')
 
     catalog = subhero('Seven connected novels', 'The books.', 'Start with What We Asked For. Follow the crossing, the people left behind, and the world their choices make possible.')
@@ -188,9 +186,7 @@ def build():
     contact += '<section class="section"><div class="shell two-col"><article class="prose"><h2>Press & publishing.</h2><p>For review-copy requests, interviews, permissions, and rights inquiries, contact Seer Press.</p><p><a class="contact-link" href="mailto:press@i4seer.com">press@i4seer.com</a></p><h2>For B. Carter.</h2><p>For author correspondence, use:</p><p><a class="contact-link" href="mailto:authors@i4seer.com">authors@i4seer.com</a></p></article><aside class="aside-note"><p class="eyebrow">Stay with the story</p><h2>Publication updates.</h2><p>Books 1–6 are available now. The seventh and final novel, The World They Kept, is expected by December 20, 2026. Follow the news and book pages for the series conclusion and edition details.</p><a class="text-link" href="/news/">Visit publication news</a></aside></div></section>'
     page('/contact/', 'Contact — Let It In & Seer Press', 'Contact Seer Press and B. Carter about Let It In, review copies, interviews, and publishing rights.', contact)
 
-    others = subhero('The Seer Press collection', 'Other worlds.<br>Other ways in.', 'Explore more stories by B. Carter, from dark folklore and psychological drama to fantasy and adventure.')
-    others += '<section class="section"><div class="shell">' + collections(COLLECTIONS) + '</div></section>'
-    page('/other-series/', 'Other Seer Collections — Let It In', 'Explore Seer Fairies, Seer Frights, Seer Warns, Seer Worlds, Journey, and Seer Stories from B. Carter and Seer Press.', others)
+    # The shared helper writes the central collection-directory redirect.
     missing = subhero('Page not found', 'This door leads nowhere.', 'The page you’re looking for could not be found.')
     missing += '<section class="section"><div class="shell actions"><a class="btn btn-primary" href="/">Return home</a><a class="btn btn-outline" href="/books/">Explore the books</a></div></section>'
     page('/404.html', 'Page Not Found — Let It In', 'Return to the Let It In series website.', missing, track=False)
@@ -205,3 +201,4 @@ def build():
 
 if __name__ == '__main__':
     build()
+    update_discovery(ROOT)
