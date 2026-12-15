@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = json.loads((ROOT / 'data/site.json').read_text(encoding='utf-8'))
 BOOKS = json.loads((ROOT / 'data/books.json').read_text(encoding='utf-8'))
 COLLECTIONS = json.loads((ROOT / 'data/collections.json').read_text(encoding='utf-8'))
+NAVIGATION = json.loads((ROOT / 'data/seer-family.json').read_text(encoding='utf-8'))
 PUBLICATION = json.loads((ROOT / 'docs/amazon-editions.json').read_text(encoding='utf-8'))
 PUBLISHED = [book for book in BOOKS if book['status'] == 'published']
 FINALE = next(book for book in BOOKS if book.get('is_series_finale'))
@@ -60,8 +61,12 @@ def brand():
 
 
 def family():
-    links = ''.join('<a href="' + e(c['website']) + '">' + e(c['name'].removeprefix('Seer ')) + '</a>' for c in COLLECTIONS)
-    links += '<a href="/" aria-current="true">Let It In</a>'
+    names = {'seer-worlds': 'Worlds', 'journey': 'Journey', 'seer-frights': 'Frights',
+             'seer-warns': 'Warns', 'seer-fairies': 'Fairies', 'seer-stories': 'Stories',
+             'let-it-in': 'Let It In', 'seer-after-dark': 'After Dark'}
+    links = ''.join('<a href="' + e('/' if item['slug'] == 'let-it-in' else item['website']) + '"' +
+                    (' aria-current="true"' if item['slug'] == 'let-it-in' else '') +
+                    '>' + e(names[item['slug']]) + '</a>' for item in NAVIGATION)
     return '<nav class="family-bar" aria-label="Seer Press websites"><div class="shell family-inner"><a class="family-home" href="https://i4seer.com/">i4Seer Home</a><div class="family-links">' + links + '</div><details class="family-mobile"><summary>Collections</summary><nav aria-label="Seer collections">' + links + '</nav></details></div></nav>'
 
 
