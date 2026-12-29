@@ -56,7 +56,7 @@
   {
     "source": "book04/kdp-export/the-quiet-house-cover-front.jpg",
     "asset": "/assets/covers/the-quiet-house.webp",
-    "source_sha256": "49d06594c3b3ec4ebbfa46178a62ad65b0dcb5a89ab847be585cbe63f927db48",
+    "source_sha256": "44a9281ed5e14c585c4c41862e63cb4463c297ec832093ad13c40c8b0bd0b93e",
     "dimensions": [
       800,
       1235
@@ -65,7 +65,7 @@
   {
     "source": "book04/images-print/background.png",
     "asset": "/assets/scenes/the-quiet-house.webp",
-    "source_sha256": "af218b1bfdc5853cdebc3051981095665e97aa4045475297c49e4abe4be855a3",
+    "source_sha256": "cc3d992d0ecfc95370bf705b1921aac82dc792c7301b00dfd8ae73660e230bc6",
     "dimensions": [
       1511,
       1041
@@ -74,7 +74,7 @@
   {
     "source": "book05/kdp-export/what-we-remember-cover-front.jpg",
     "asset": "/assets/covers/what-we-remember.webp",
-    "source_sha256": "9662d092e5ff3928828967ac33772d56fd9dc1c3d975f25d478a0b374b9067bd",
+    "source_sha256": "7e0a4e6b4b9b4024854a1babc7b2fb5a8e5c6bc16fac2cd035defbd0bd8c0767",
     "dimensions": [
       800,
       1235
@@ -83,7 +83,7 @@
   {
     "source": "book05/images-print/background.png",
     "asset": "/assets/scenes/what-we-remember.webp",
-    "source_sha256": "93734634dbfbe32f850b66851817e218c5fecf081ef2ba01275be97c65e1c382",
+    "source_sha256": "ba7edd762c45f8b3bfbaeb891d643f928dcea46832fbc141b37f53d0c773a4e2",
     "dimensions": [
       1511,
       1041
@@ -110,7 +110,7 @@
   {
     "source": "book07/kdp-export/the-world-they-kept-cover-front.jpg",
     "asset": "/assets/covers/the-world-they-kept.webp",
-    "source_sha256": "062f9ecdc97dee0b2c30a5a75d04432b2c3a50486236e6b2f5480682c071d90b",
+    "source_sha256": "9ab8b56c4d06205a96f5b3b167e0dd2bcef43a9d20c42eb91c6923ce6b5293ed",
     "dimensions": [
       800,
       1235
@@ -119,7 +119,7 @@
   {
     "source": "book07/images-print/background.png",
     "asset": "/assets/scenes/the-world-they-kept.webp",
-    "source_sha256": "d8daff7effa846ad67d187825b093b65531ae066622e2c7d0943fd551a314f71",
+    "source_sha256": "7d128d0948155534f8f83ddb4a80fe135ae120dfe7856b16f58784ff1ca6e601",
     "dimensions": [
       1511,
       1041

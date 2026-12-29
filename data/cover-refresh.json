@@ -1,14 +1,8 @@
 {
-  "refreshed_at": "2026-12-29T10:12:28.698541-05:00",
+  "refreshed_at": "2026-12-29T13:40:15.950408-05:00",
   "source": "C:\\SeerPress\\LETITIN",
   "series": "let-it-in",
   "updated_books": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
     7
   ],
   "retained_books_without_new_exports": [],
@@ -41,9 +35,9 @@
       "book": 4,
       "kind": "cover",
       "source": "C:\\SeerPress\\LETITIN\\book04\\kdp-export\\the-quiet-house-cover-front.jpg",
-      "source_sha256": "49d06594c3b3ec4ebbfa46178a62ad65b0dcb5a89ab847be585cbe63f927db48",
+      "source_sha256": "44a9281ed5e14c585c4c41862e63cb4463c297ec832093ad13c40c8b0bd0b93e",
       "asset": "assets/covers/the-quiet-house.webp",
-      "sha256": "3908580ebacde3d5159da9a11525a3effe2b5b67a54d986b8e1d284bdb91b2ca",
+      "sha256": "d0b669b15618d3f378aba22a1de04513e1a7b429d394f20138408da9c53ef08e",
       "size": [
         800,
         1235
@@ -53,9 +47,9 @@
       "book": 7,
       "kind": "cover",
       "source": "C:\\SeerPress\\LETITIN\\book07\\kdp-export\\the-world-they-kept-cover-front.jpg",
-      "source_sha256": "062f9ecdc97dee0b2c30a5a75d04432b2c3a50486236e6b2f5480682c071d90b",
+      "source_sha256": "9ab8b56c4d06205a96f5b3b167e0dd2bcef43a9d20c42eb91c6923ce6b5293ed",
       "asset": "assets/covers/the-world-they-kept.webp",
-      "sha256": "e6d8fd34c4b55ee178965f7ed9812c230473db65ea9aee74d2a973877316a8b2",
+      "sha256": "090721069fae849711978e277259dccd0d5525d71f6b5e262e3735603be68de4",
       "size": [
         800,
         1235
@@ -89,9 +83,9 @@
       "book": 5,
       "kind": "cover",
       "source": "C:\\SeerPress\\LETITIN\\book05\\kdp-export\\what-we-remember-cover-front.jpg",
-      "source_sha256": "9662d092e5ff3928828967ac33772d56fd9dc1c3d975f25d478a0b374b9067bd",
+      "source_sha256": "7e0a4e6b4b9b4024854a1babc7b2fb5a8e5c6bc16fac2cd035defbd0bd8c0767",
       "asset": "assets/covers/what-we-remember.webp",
-      "sha256": "a3ba3de921d20a7658cabe91a818bcad9b5b2fae135e106a7ad31d2a60c82555",
+      "sha256": "5bde31f7f9c3f42f403ebbfe821adb614574b5ecb600fb15a53580e2d0cc5c36",
       "size": [
         800,
         1235
@@ -125,9 +119,9 @@
       "book": 4,
       "kind": "scene",
       "source": "C:\\SeerPress\\LETITIN\\book04\\images-print\\background.png",
-      "source_sha256": "af218b1bfdc5853cdebc3051981095665e97aa4045475297c49e4abe4be855a3",
+      "source_sha256": "cc3d992d0ecfc95370bf705b1921aac82dc792c7301b00dfd8ae73660e230bc6",
       "asset": "assets/scenes/the-quiet-house.webp",
-      "sha256": "19c80a11c579c8ac77fbdc1bf658a0e81cc9820d5082f68c4d1f2c1cc5437260",
+      "sha256": "fabee7b034b92d1e6a92f5f18767111041011349718b2145c1949b60c887a67e",
       "size": [
         1511,
         1041
@@ -137,9 +131,9 @@
       "book": 7,
       "kind": "scene",
       "source": "C:\\SeerPress\\LETITIN\\book07\\images-print\\background.png",
-      "source_sha256": "d8daff7effa846ad67d187825b093b65531ae066622e2c7d0943fd551a314f71",
+      "source_sha256": "7d128d0948155534f8f83ddb4a80fe135ae120dfe7856b16f58784ff1ca6e601",
       "asset": "assets/scenes/the-world-they-kept.webp",
-      "sha256": "ae9b52fe7232418b9115a68f00d845dea3912d10178030521964e0171f3b5120",
+      "sha256": "e75cd05ba3d4cf4d8be4650c809fd2fe930441dbdbe2a1154efa3d73c0b811b3",
       "size": [
         1511,
         1041
@@ -173,13 +167,20 @@
       "book": 5,
       "kind": "scene",
       "source": "C:\\SeerPress\\LETITIN\\book05\\images-print\\background.png",
-      "source_sha256": "93734634dbfbe32f850b66851817e218c5fecf081ef2ba01275be97c65e1c382",
+      "source_sha256": "ba7edd762c45f8b3bfbaeb891d643f928dcea46832fbc141b37f53d0c773a4e2",
       "asset": "assets/scenes/what-we-remember.webp",
-      "sha256": "2e9e0cb93341425ac843454dba7d1bce58498ad83c5467f56514a74aeb4cf5f6",
+      "sha256": "e7a328668cd6628660a13f47cc929564128ac781e2f15ae373485ff2d68acde0",
       "size": [
         1511,
         1041
       ]
     }
+  ],
+  "requested_books": [
+    7
+  ],
+  "updated_assets": [
+    "assets/covers/the-world-they-kept.webp",
+    "assets/scenes/the-world-they-kept.webp"
   ]
 }
