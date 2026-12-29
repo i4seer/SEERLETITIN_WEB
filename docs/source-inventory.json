@@ -1,125 +1,125 @@
 [
   {
-    "source": "book01/images-print/cover-front.png",
+    "source": "book01/kdp-export/what-we-asked-for-cover-front.jpg",
     "asset": "/assets/covers/what-we-asked-for.webp",
-    "source_sha256": "538381f1a86fcc1d38ae2f59fa945724f0cf2358cbcaef4024af6fd4a737b57e",
+    "source_sha256": "233280d58755ffd527504f601f6e7d3716150a2abcf9121fbb91cc820ee1de2b",
     "dimensions": [
       800,
-      1280
+      1235
     ]
   },
   {
-    "source": "book01/images-print/background-concept-03-master.png",
+    "source": "book01/images-print/background.png",
     "asset": "/assets/scenes/what-we-asked-for.webp",
-    "source_sha256": "b2218865a31039809296a1dc9c9cd1a5779fc24115ea20575bd9b196e0fe4468",
+    "source_sha256": "6d5a76905e87d7745e83c3bd6566910d5b6284fc17e62a8441ab1053559cf28b",
     "dimensions": [
       1511,
       1041
     ]
   },
   {
-    "source": "book02/images-print/cover-front.png",
+    "source": "book02/kdp-export/someone-else-is-home-cover-front.jpg",
     "asset": "/assets/covers/someone-else-is-home.webp",
-    "source_sha256": "654c522cec74f2f198412d54d4841932a221286f55a7fd49a2e24c91c2fabce4",
+    "source_sha256": "b23eeacadfd8756b935300c9faa6de255a2b7b29122f1fc4a8ad7f31deb0a4f8",
     "dimensions": [
       800,
-      1280
+      1235
     ]
   },
   {
-    "source": "book02/images-print/background-window-master.png",
+    "source": "book02/images-print/background.png",
     "asset": "/assets/scenes/someone-else-is-home.webp",
-    "source_sha256": "8a5455b3e02b8c14d8d58077b6a510b810bc6d09ad2b2735a5d8f71a0ca2e032",
+    "source_sha256": "0ecf61c21b834ec6cd1e60ce9fbf61dd94eb04da0ea4771648bda3c85ec255ea",
     "dimensions": [
       1516,
       1037
     ]
   },
   {
-    "source": "book03/images-print/cover-front.png",
+    "source": "book03/kdp-export/those-who-stayed-cover-front.jpg",
     "asset": "/assets/covers/those-who-stayed.webp",
-    "source_sha256": "8a38bd928eb48bc09aaa04b368957ade77296ca492cc0183cc30825177bb43bf",
+    "source_sha256": "9187b1cf9c08f5c914eeac8bfbb280a7ce64a19f37bce70c17b007da253c7c95",
     "dimensions": [
       800,
-      1280
+      1235
     ]
   },
   {
-    "source": "book03/images-print/background-care-master.png",
+    "source": "book03/images-print/background.png",
     "asset": "/assets/scenes/those-who-stayed.webp",
-    "source_sha256": "07be1478f366df7805159c05791e1acc81d02b2fef3bd86d56d7c99ebc4739df",
+    "source_sha256": "3835e549b6a46dcd5110b9d9655bddd60cf18cebd136dff87ec681e6809a962f",
     "dimensions": [
       1511,
       1041
     ]
   },
   {
-    "source": "book04/images-print/cover-front.png",
+    "source": "book04/kdp-export/the-quiet-house-cover-front.jpg",
     "asset": "/assets/covers/the-quiet-house.webp",
-    "source_sha256": "af182349ddb40526e2b599bf05f56dabf456bde1bec56d0bf4ae73950928c9d7",
+    "source_sha256": "49d06594c3b3ec4ebbfa46178a62ad65b0dcb5a89ab847be585cbe63f927db48",
     "dimensions": [
       800,
-      1280
+      1235
     ]
   },
   {
-    "source": "book04/images-print/background-kennel-master.png",
+    "source": "book04/images-print/background.png",
     "asset": "/assets/scenes/the-quiet-house.webp",
-    "source_sha256": "94e4688ecba0ea4fad92d368b628e4993f4eae293545b19ade763f38a5bdbad0",
+    "source_sha256": "af218b1bfdc5853cdebc3051981095665e97aa4045475297c49e4abe4be855a3",
     "dimensions": [
       1511,
       1041
     ]
   },
   {
-    "source": "book05/images-print/cover-front.png",
+    "source": "book05/kdp-export/what-we-remember-cover-front.jpg",
     "asset": "/assets/covers/what-we-remember.webp",
-    "source_sha256": "7ab076b96f8fd321055b83dbef5e6b6654ab1e5221edfe228a6181bddeca4c66",
+    "source_sha256": "9662d092e5ff3928828967ac33772d56fd9dc1c3d975f25d478a0b374b9067bd",
     "dimensions": [
       800,
-      1280
+      1235
     ]
   },
   {
-    "source": "book05/images-print/background-waiting-room-master.png",
+    "source": "book05/images-print/background.png",
     "asset": "/assets/scenes/what-we-remember.webp",
-    "source_sha256": "7c869b0ea93defd862bbcddd475092b0352f47449c269c7789142ef258a9888c",
+    "source_sha256": "93734634dbfbe32f850b66851817e218c5fecf081ef2ba01275be97c65e1c382",
     "dimensions": [
       1511,
       1041
     ]
   },
   {
-    "source": "book06/images-print/cover-front.png",
+    "source": "book06/kdp-export/better-every-day-cover-front.jpg",
     "asset": "/assets/covers/better-every-day.webp",
-    "source_sha256": "0847c5eb114158ebb24ef835d1ac27fb5bd2dd7afe577935ffe900c1efee98c2",
+    "source_sha256": "f5aaae0723d5c2b6d023c14456b6b64514f5f96dd69ee13f7677d440c5676629",
     "dimensions": [
       800,
-      1280
+      1235
     ]
   },
   {
-    "source": "book06/images-print/background-crossing-master.png",
+    "source": "book06/images-print/background.png",
     "asset": "/assets/scenes/better-every-day.webp",
-    "source_sha256": "f0372a313635db6863c4b5e5cadaa0afd69eddcf0902ea7878a9e7fec62658ba",
+    "source_sha256": "8414d448abdd7836f57410f96f7c293f29af0018dfbf74a0f3928edb5678f8ff",
     "dimensions": [
       1510,
       1041
     ]
   },
   {
-    "source": "book07/images-print/cover-front.png",
+    "source": "book07/kdp-export/the-world-they-kept-cover-front.jpg",
     "asset": "/assets/covers/the-world-they-kept.webp",
-    "source_sha256": "325c683fde0e5b7a15a6da436dd0bf11df39a23ff2d610fb6b88f19e5517a3c1",
+    "source_sha256": "062f9ecdc97dee0b2c30a5a75d04432b2c3a50486236e6b2f5480682c071d90b",
     "dimensions": [
       800,
-      1280
+      1235
     ]
   },
   {
-    "source": "book07/images-print/background-larch-field-master.png",
+    "source": "book07/images-print/background.png",
     "asset": "/assets/scenes/the-world-they-kept.webp",
-    "source_sha256": "e5aa8b9f4d74a0f1e1bbbbacc72e58526907ff83da6b882f11d488d1df04ff44",
+    "source_sha256": "d8daff7effa846ad67d187825b093b65531ae066622e2c7d0943fd551a314f71",
     "dimensions": [
       1511,
       1041

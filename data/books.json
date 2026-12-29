@@ -16,7 +16,7 @@
     "source": "book01/images-print/cover-copy.txt",
     "cover_size": [
       800,
-      1280
+      1235
     ],
     "is_series_finale": false,
     "publication_confirmed_on": "2026-12-13",
@@ -39,7 +39,7 @@
     "source": "book02/images-print/cover-copy.txt",
     "cover_size": [
       800,
-      1280
+      1235
     ],
     "is_series_finale": false,
     "publication_confirmed_on": "2026-12-13",
@@ -62,7 +62,7 @@
     "source": "book03/images-print/cover-copy.txt",
     "cover_size": [
       800,
-      1280
+      1235
     ],
     "is_series_finale": false,
     "publication_confirmed_on": "2026-12-13",
@@ -85,7 +85,7 @@
     "source": "book04/images-print/cover-copy.txt",
     "cover_size": [
       800,
-      1280
+      1235
     ],
     "is_series_finale": false,
     "publication_confirmed_on": "2026-12-13",
@@ -108,7 +108,7 @@
     "source": "book05/images-print/cover-copy.txt",
     "cover_size": [
       800,
-      1280
+      1235
     ],
     "is_series_finale": false,
     "publication_confirmed_on": "2026-12-13",
@@ -131,7 +131,7 @@
     "source": "book06/images-print/cover-copy.txt",
     "cover_size": [
       800,
-      1280
+      1235
     ],
     "is_series_finale": false,
     "publication_confirmed_on": "2026-12-13",
@@ -143,9 +143,9 @@
     "title": "The World They Kept",
     "slug": "the-world-they-kept",
     "isbn": "9798950268489",
-    "status": "forthcoming",
-    "kindle": "",
-    "paperback": "",
+    "status": "published",
+    "kindle": "https://www.amazon.com/dp/B0HN37XC98?binding=kindle_edition",
+    "paperback": "https://www.amazon.com/dp/B0HN37XC98?binding=paperback",
     "cover": "/assets/covers/the-world-they-kept.webp",
     "scene": "/assets/scenes/the-world-they-kept.webp",
     "tagline": "The world still worked. Just not for everyone.",
@@ -155,12 +155,13 @@
     "source": "book07/images-print/cover-copy.txt",
     "cover_size": [
       800,
-      1280
+      1235
     ],
     "is_series_finale": true,
-    "release_window_end": "2026-12-20",
-    "release_window_label": "Expected by December 20, 2026",
-    "release_window_precision": "end of next week; no exact day announced",
-    "concludes_series": true
+    "concludes_series": true,
+    "edition_link_scope": "series",
+    "publication_confirmed_on": "2026-12-29",
+    "publication_confirmation_source": "Author confirmed Book 7 is published and Let It In is complete.",
+    "edition_link_note": "Choose The World They Kept (Book 7) from the supplied Kindle or paperback series listing."
   }
 ]

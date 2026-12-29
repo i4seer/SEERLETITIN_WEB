@@ -1,0 +1,185 @@
+{
+  "refreshed_at": "2026-12-29T10:12:28.698541-05:00",
+  "source": "C:\\SeerPress\\LETITIN",
+  "series": "let-it-in",
+  "updated_books": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "retained_books_without_new_exports": [],
+  "assets": [
+    {
+      "book": 6,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\LETITIN\\book06\\kdp-export\\better-every-day-cover-front.jpg",
+      "source_sha256": "f5aaae0723d5c2b6d023c14456b6b64514f5f96dd69ee13f7677d440c5676629",
+      "asset": "assets/covers/better-every-day.webp",
+      "sha256": "cb4ac3337ea998f61fe863313c54167d98e80ded9364a23fb2e8c1dc82487b55",
+      "size": [
+        800,
+        1235
+      ]
+    },
+    {
+      "book": 2,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\LETITIN\\book02\\kdp-export\\someone-else-is-home-cover-front.jpg",
+      "source_sha256": "b23eeacadfd8756b935300c9faa6de255a2b7b29122f1fc4a8ad7f31deb0a4f8",
+      "asset": "assets/covers/someone-else-is-home.webp",
+      "sha256": "5a40d3b3b2a969859bdb4672f065c68017092c2efb39998b67751ecddd952a35",
+      "size": [
+        800,
+        1235
+      ]
+    },
+    {
+      "book": 4,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\LETITIN\\book04\\kdp-export\\the-quiet-house-cover-front.jpg",
+      "source_sha256": "49d06594c3b3ec4ebbfa46178a62ad65b0dcb5a89ab847be585cbe63f927db48",
+      "asset": "assets/covers/the-quiet-house.webp",
+      "sha256": "3908580ebacde3d5159da9a11525a3effe2b5b67a54d986b8e1d284bdb91b2ca",
+      "size": [
+        800,
+        1235
+      ]
+    },
+    {
+      "book": 7,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\LETITIN\\book07\\kdp-export\\the-world-they-kept-cover-front.jpg",
+      "source_sha256": "062f9ecdc97dee0b2c30a5a75d04432b2c3a50486236e6b2f5480682c071d90b",
+      "asset": "assets/covers/the-world-they-kept.webp",
+      "sha256": "e6d8fd34c4b55ee178965f7ed9812c230473db65ea9aee74d2a973877316a8b2",
+      "size": [
+        800,
+        1235
+      ]
+    },
+    {
+      "book": 3,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\LETITIN\\book03\\kdp-export\\those-who-stayed-cover-front.jpg",
+      "source_sha256": "9187b1cf9c08f5c914eeac8bfbb280a7ce64a19f37bce70c17b007da253c7c95",
+      "asset": "assets/covers/those-who-stayed.webp",
+      "sha256": "fae398bc8184f0254c5390bf5e7ea69d8c952af3c820c9412f8a95908bde1ee6",
+      "size": [
+        800,
+        1235
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\LETITIN\\book01\\kdp-export\\what-we-asked-for-cover-front.jpg",
+      "source_sha256": "233280d58755ffd527504f601f6e7d3716150a2abcf9121fbb91cc820ee1de2b",
+      "asset": "assets/covers/what-we-asked-for.webp",
+      "sha256": "9f7fe0f9335eaf89aedcdbf14912d2c55da183a156ab5b4c6b3c051aa624c805",
+      "size": [
+        800,
+        1235
+      ]
+    },
+    {
+      "book": 5,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\LETITIN\\book05\\kdp-export\\what-we-remember-cover-front.jpg",
+      "source_sha256": "9662d092e5ff3928828967ac33772d56fd9dc1c3d975f25d478a0b374b9067bd",
+      "asset": "assets/covers/what-we-remember.webp",
+      "sha256": "a3ba3de921d20a7658cabe91a818bcad9b5b2fae135e106a7ad31d2a60c82555",
+      "size": [
+        800,
+        1235
+      ]
+    },
+    {
+      "book": 6,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\LETITIN\\book06\\images-print\\background.png",
+      "source_sha256": "8414d448abdd7836f57410f96f7c293f29af0018dfbf74a0f3928edb5678f8ff",
+      "asset": "assets/scenes/better-every-day.webp",
+      "sha256": "1cf2086afed14b10bbdffcad1712bf137393d77e759fe2ce33e4e1e67f0a4bb5",
+      "size": [
+        1510,
+        1041
+      ]
+    },
+    {
+      "book": 2,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\LETITIN\\book02\\images-print\\background.png",
+      "source_sha256": "0ecf61c21b834ec6cd1e60ce9fbf61dd94eb04da0ea4771648bda3c85ec255ea",
+      "asset": "assets/scenes/someone-else-is-home.webp",
+      "sha256": "f52f5f5a9be12a44aa8f76364375d3d46537de56b3fd82eee12cc1ba7c571cc7",
+      "size": [
+        1516,
+        1037
+      ]
+    },
+    {
+      "book": 4,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\LETITIN\\book04\\images-print\\background.png",
+      "source_sha256": "af218b1bfdc5853cdebc3051981095665e97aa4045475297c49e4abe4be855a3",
+      "asset": "assets/scenes/the-quiet-house.webp",
+      "sha256": "19c80a11c579c8ac77fbdc1bf658a0e81cc9820d5082f68c4d1f2c1cc5437260",
+      "size": [
+        1511,
+        1041
+      ]
+    },
+    {
+      "book": 7,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\LETITIN\\book07\\images-print\\background.png",
+      "source_sha256": "d8daff7effa846ad67d187825b093b65531ae066622e2c7d0943fd551a314f71",
+      "asset": "assets/scenes/the-world-they-kept.webp",
+      "sha256": "ae9b52fe7232418b9115a68f00d845dea3912d10178030521964e0171f3b5120",
+      "size": [
+        1511,
+        1041
+      ]
+    },
+    {
+      "book": 3,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\LETITIN\\book03\\images-print\\background.png",
+      "source_sha256": "3835e549b6a46dcd5110b9d9655bddd60cf18cebd136dff87ec681e6809a962f",
+      "asset": "assets/scenes/those-who-stayed.webp",
+      "sha256": "341acdd7b42778aa8efcda3258200461fb6a7de7176cdcfb541e9cf640f496a6",
+      "size": [
+        1511,
+        1041
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\LETITIN\\book01\\images-print\\background.png",
+      "source_sha256": "6d5a76905e87d7745e83c3bd6566910d5b6284fc17e62a8441ab1053559cf28b",
+      "asset": "assets/scenes/what-we-asked-for.webp",
+      "sha256": "d4ffadc4ba50a65530610bcc381e9257cf6e3d4e72591cfd2819a5af5e7aedc6",
+      "size": [
+        1511,
+        1041
+      ]
+    },
+    {
+      "book": 5,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\LETITIN\\book05\\images-print\\background.png",
+      "source_sha256": "93734634dbfbe32f850b66851817e218c5fecf081ef2ba01275be97c65e1c382",
+      "asset": "assets/scenes/what-we-remember.webp",
+      "sha256": "2e9e0cb93341425ac843454dba7d1bce58498ad83c5467f56514a74aeb4cf5f6",
+      "size": [
+        1511,
+        1041
+      ]
+    }
+  ]
+}

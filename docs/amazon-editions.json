@@ -1,16 +1,9 @@
 {
-  "verified_on": "2026-12-13",
-  "author_confirmation": "Books 1–6 are published. Book 7 is due at the end of next week and finishes the series.",
+  "author_confirmation": "All seven books are published. The World They Kept (Book 7) finishes the complete Let It In series.",
   "series_links": {
     "kindle": "https://www.amazon.com/dp/B0HN37XC98?binding=kindle_edition",
     "paperback": "https://www.amazon.com/dp/B0HN37XC98?binding=paperback"
   },
-  "edition_counts": {
-    "kindle": 6,
-    "paperback_listed": 5,
-    "paperback_with_add_to_cart": 4
-  },
-  "verification_notes": "Checked both supplied series URLs in the browser. The stale series heading says four books, while the actual list and Kindle purchase bundle contain six. All six have Buy now controls on the Kindle view. Paperback view has Add to cart for Books 1–4; Book 5 exposes a paperback ASIN with See all buying options. Book 6 links back to its Kindle ASIN, and its individual Kindle page shows only a Kindle format. No Book 6 paperback link is invented.",
   "books": [
     {
       "number": 1,
@@ -88,13 +81,32 @@
       "number": 7,
       "title": "The World They Kept",
       "slug": "the-world-they-kept",
-      "status": "forthcoming",
-      "kindle": "",
-      "paperback": "",
-      "release_window_end": "2026-12-20",
-      "release_window_label": "Expected by December 20, 2026",
-      "release_window_precision": "end of next week; no exact day announced",
-      "concludes_series": true
+      "status": "published",
+      "kindle": "https://www.amazon.com/dp/B0HN37XC98?binding=kindle_edition",
+      "paperback": "https://www.amazon.com/dp/B0HN37XC98?binding=paperback",
+      "concludes_series": true,
+      "edition_link_scope": "series",
+      "author_confirmed_on": "2026-12-29"
     }
-  ]
+  ],
+  "historical_amazon_checks": [
+    {
+      "verified_on": "2026-12-13",
+      "edition_counts": {
+        "kindle": 6,
+        "paperback_listed": 5,
+        "paperback_with_add_to_cart": 4
+      },
+      "verification_notes": "Checked both supplied series URLs in the browser. The stale series heading says four books, while the actual list and Kindle purchase bundle contain six. All six have Buy now controls on the Kindle view. Paperback view has Add to cart for Books 1–4; Book 5 exposes a paperback ASIN with See all buying options. Book 6 links back to its Kindle ASIN, and its individual Kindle page shows only a Kindle format. No Book 6 paperback link is invented."
+    }
+  ],
+  "author_confirmed_on": "2026-12-29",
+  "series_status": "complete",
+  "series_complete": true,
+  "current_counts": {
+    "published_books": 7,
+    "books_with_kindle_links": 7,
+    "books_with_paperback_links": 6
+  },
+  "verification_notes": "Completion and Book 7 publication are confirmed by the author. Book 7 uses the supplied format-specific Amazon series listings; no individual Book 7 ASIN is inferred. The earlier retailer snapshot and Book 6 paperback uncertainty remain historical records."
 }

@@ -4,10 +4,12 @@
   "publisher": "Seer Press",
   "company": "Institute for Seer LLC",
   "base_url": "https://letitin.i4seer.com",
-  "updated": "2026-12-13",
-  "source_project": "C:/SEERLETITIN",
-  "publication_note": "Books 1–6 are published, confirmed by the author on December 13, 2026. The World They Kept (Book 7) is expected by the end of next week, December 20, 2026, and concludes the seven-book series.",
+  "updated": "2026-12-29",
+  "source_project": "C:/SeerPress/LETITIN",
+  "publication_note": "Let It In is complete. All seven novels are published, confirmed by the author. The World They Kept, Book 7, concludes the series.",
   "series_total": 7,
-  "series_status": "final book forthcoming",
-  "series_concludes_with": 7
+  "series_status": "complete",
+  "series_concludes_with": 7,
+  "series_complete": true,
+  "series_completed_confirmed_on": "2026-12-29"
 }

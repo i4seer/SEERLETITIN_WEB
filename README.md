@@ -5,7 +5,7 @@ Inspired by the Seer Fairies website's book browsing, author pages, series guida
 and collection links. Let It In has its own charcoal, ivory, and burnt-orange theme,
 the Alfa Slab One lettering used on the actual covers, and original book artwork.
 
-Books 1–6 are **published**, confirmed by the author December 13, 2026. Amazon confirms six Kindle editions and lists paperback editions for Books 1–5. The World They Kept (Book 7) is the concluding novel, expected by the end of next week: December 20, 2026. This is a release-window deadline, not a confirmed exact publication day or preorder date.
+Let It In is **complete**. All seven novels are published, confirmed by the author on December 29, 2026. The World They Kept (Book 7) is the published finale. Its Kindle and paperback links use the author-supplied Amazon series listings; readers choose Book 7 there. Existing edition links for Books 1–6 are preserved.
 
 ## Local files and deployment
 
@@ -59,3 +59,8 @@ All seven production fronts and their text-free background scenes are refreshed 
 Book 7, *The World They Kept*, remains forthcoming. Its `release_window_end` is `2026-12-20`, interpreting the author's “end of next week” on Sunday, December 13. Reader-facing copy says “Expected by December 20, 2026.” An exact release day is not claimed in structured data. Its refreshed cover is featured separately on Home, Books, The Story and News, and the individual book page states that it is the seventh and final novel and concludes the series. The six published books have edition links. The site is not labeled complete already; Book 7 is the announced conclusion.
 
 The existing dark theme, author biography and seven-collection navigation are retained. Reading samples remain on Amazon after publication. All work is local; the owner handles GitHub, deployment and validation.
+
+
+## Current cover refresh — December 29, 2026
+
+Books now live under `C:/SeerPress`; this website is in `C:/SeerPress_Web/SEERLETITIN_WEB`. Run `python scripts/refresh_covers.py` (Pillow required) to import the current KDP front JPEGs and `images-print/background.png` paintings. This artwork-only command keeps reader copy, publication status, Amazon links, navigation and the existing theme. It records exact source paths, hashes and retained editions in `data/cover-refresh.json`; books without new exports retain their earlier artwork. The new command supersedes the older source-refresh paths below. A normal page build still uses saved local artwork. No Git or deployment actions.
